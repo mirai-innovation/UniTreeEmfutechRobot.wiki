@@ -1,6 +1,7 @@
 # SDK Concepts
 
-![](https://doc-cdn.unitree.com/static/2023/10/13/85b2dfd399ed4a96b06952d28fde02f7_8000x4500.png))
+![](https://doc-cdn.unitree.com/static/2023/10/13/85b2dfd399ed4a96b06952d28fde02f7_8000x4500.png)
+
 Go2 adopts DDS as the messaging middleware, and the main data interaction adopts two modes: subscribe/publish and request/response.
 
 * Subscription/Publishing: The receiver subscribes to a certain message, and the sender sends messages to the receiver based on the subscription list, mainly used for medium to high frequency or continuous data interaction.
